@@ -1,0 +1,9 @@
+# 忽略 CMake 编译生成的整个 build 目录
+build/
+
+build2/
+
+# 备份或临时文件（可选）
+*.swp
+*~
+.DS_Store
